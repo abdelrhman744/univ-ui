@@ -4,10 +4,22 @@ import {
     FileText,
     MessageSquare,
     User,
+    CalendarDays,
+    BarChart3,
+    BadgeDollarSign,
+    Facebook,
     type LucideIcon,
 } from "lucide-react";
 
-type IconName = "dashboard" | "documents" | "chatbot" | "user";
+export type IconName =
+    | "dashboard"
+    | "documents"
+    | "chatbot"
+    | "user"
+    | "events"
+    | "analytics"
+    | "reports"
+    | "facebook";
 
 type PortalSidebarItemProps = {
     href: string;
@@ -21,6 +33,10 @@ const iconMap: Record<IconName, LucideIcon> = {
     documents: FileText,
     chatbot: MessageSquare,
     user: User,
+    events: CalendarDays,
+    analytics: BarChart3,
+    reports: BadgeDollarSign,
+    facebook: Facebook,
 };
 
 export default function PortalSidebarItem({

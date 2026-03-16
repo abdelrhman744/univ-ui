@@ -3,13 +3,13 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Sparkles, LogIn, User } from "lucide-react";
-import PortalSidebarItem from "./portal-sidebar-item";
+import PortalSidebarItem, { type IconName } from "./portal-sidebar-item";
 import PortalUserCard from "./portal-user-card";
 
 type SidebarItem = {
     label: string;
     href: string;
-    icon: "dashboard" | "documents" | "chatbot" | "user";
+    icon: IconName;
 };
 
 type PortalSidebarProps = {

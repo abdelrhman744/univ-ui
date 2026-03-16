@@ -201,22 +201,7 @@ export default function LoginPage() {
                                 </button>
                             </div>
 
-                            <div className="mt-10 text-center">
-                                <p className="text-sm text-[#000A14]/42">
-                                    System supports multiple roles:
-                                </p>
-
-                                <div className="mt-4 flex flex-wrap items-center justify-center gap-3">
-                                    {roles.map((role) => (
-                                        <span
-                                            key={role}
-                                            className="rounded-full border border-[#000A14]/10 bg-[#FDFDFE] px-4 py-2 text-sm text-[#000A14]/70"
-                                        >
-                                            {role}
-                                        </span>
-                                    ))}
-                                </div>
-                            </div>
+                            
                         </div>
                     </div>
                 </div>
